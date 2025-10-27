@@ -1,0 +1,13 @@
+title,labels,body
+[US] Atualização automática de status [SP:3],"user-story,backlog,sprint-1","As a PM, I need automatic status updates so that stakeholders acompanhem o progresso.
+
+Given um projeto configurado
+When uma tarefa muda de coluna
+Then a timeline registra a mudança."
+[US] Pipeline de CI em PRs [SP:5],"user-story,backlog,sprint-1","As a Developer, I need CI em PRs so that merges ocorram com qualidade.
+
+Given um PR aberto
+When a pipeline executa
+Then testes e lint devem passar."
+[TD] Padronizar lint do repositório,"technical-debt,sprint-1",Refatorar ESLint/Flake8 conforme padrão da equipe.
+[TD] Ajustar estrutura de pastas para módulos,"technical-debt,sprint-1",Reorganizar src/ em módulos autocontidos.
